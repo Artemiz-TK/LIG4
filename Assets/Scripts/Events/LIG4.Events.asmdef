@@ -1,0 +1,16 @@
+{
+    "name": "LIG4.Events",
+    "rootNamespace": "LIG.Events",
+    "references": [
+        "GUID:974e61a195a6e7f48bdaf640b8fc4b6b"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

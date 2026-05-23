@@ -1,0 +1,19 @@
+{
+    "name": "LIG4.Gameplay",
+    "rootNamespace": "",
+    "references": [
+        "GUID:75469ad4d38634e559750d17036d5f7c",
+        "GUID:1ca2b8cb3ba6baa40ba9ab8910fe3484",
+        "GUID:974e61a195a6e7f48bdaf640b8fc4b6b",
+        "GUID:f1c1f2e9e31f4974dad31201675b2201"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

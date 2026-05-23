@@ -1,0 +1,17 @@
+{
+    "name": "LIG4.Core",
+    "rootNamespace": "LIG4.Core",
+    "references": [
+        "GUID:f1c1f2e9e31f4974dad31201675b2201",
+        "GUID:974e61a195a6e7f48bdaf640b8fc4b6b"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
